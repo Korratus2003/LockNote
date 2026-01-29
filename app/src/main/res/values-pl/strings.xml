@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">LockNote</string>
+    <string name="privacy_policy_title">Polityka Prywatności</string>
+    <string name="privacy_policy_summary">Proszę przeczytać i zaakceptować naszą Politykę Prywatności, aby kontynuować korzystanie z aplikacji. Szanujemy Twoją prywatność i nie zbieramy danych osobowych.</string>
+    <string name="privacy_policy_content">
+        Polityka Prywatności LockNote\n\n
+        Ostatnia aktualizacja: 02 Grudnia 2025\n\n
+        1. Wstęp\n
+        Witamy w LockNote. Szanujemy Twoją prywatność i jesteśmy zobowiązani do ochrony Twoich danych osobowych. Ta polityka prywatności informuje, w jaki sposób dbamy o Twoje dane osobowe podczas korzystania z naszej aplikacji, oraz o Twoich prawach do prywatności i ochronie prawnej.\n\n
+        2. Gromadzenie Danych\n
+        LockNote został zaprojektowany jako prywatna, bezpieczna aplikacja do robienia notatek. Nie zbieramy, nie przechowujemy ani nie przesyłamy żadnych Twoich danych osobowych na zewnętrzne serwery. Wszystkie dane, w tym notatki, zadania i informacje biometryczne, są przechowywane lokalnie na Twoim urządzeniu.\n\n
+        3. Dane Biometryczne\n
+        Używamy funkcji uwierzytelniania biometrycznego Twojego urządzenia (odcisk palca, odblokowanie twarzą) do zabezpieczenia Twoich notatek. Nie mamy dostępu do Twoich surowych danych biometrycznych. Uwierzytelnianie jest w całości obsługiwane przez system Android.\n\n
+        4. Uprawnienia\n
+        - Aparat/Dźwięk: Używane tylko wtedy, gdy wyraźnie zdecydujesz się dodać zdjęcia lub notatki głosowe do swoich notatek.\n
+        - Pamięć: Używana do lokalnego zapisywania notatek i plików multimedialnych.\n
+        - Powiadomienia/Alarmy: Używane do wysyłania przypomnień o notatkach i zadaniach.\n\n
+        5. Kontakt\n
+        Jeśli masz jakiekolwiek pytania dotyczące tej polityki prywatności, skontaktuj się z nami pod adresem szyszlakkonrad@gmail.com.
+    </string>
+    <string name="privacy_policy_link_text">Przeczytaj pełną Politykę Prywatności</string>
+    <string name="accept">Akceptuj</string>
+    <string name="decline">Odrzuć</string>
+    
+    <!-- Common -->
+    <string name="cancel">Anuluj</string>
+    <string name="delete">Usuń</string>
+    <string name="save">Zapisz</string>
+    <string name="back">Wstecz</string>
+    <string name="confirm">Potwierdź</string>
+    <string name="close">Zamknij</string>
+    
+    <!-- Login Screen -->
+    <string name="unlock_locknote">Odblokuj LockNote</string>
+    <string name="tap_to_unlock">Dotknij aby odblokować</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_notes">Notatki</string>
+    <string name="nav_tasks">Zadania</string>
+    <string name="nav_settings">Ustawienia</string>
+    <string name="nav_home">Start</string>
+    <string name="nav_calendar">Kalendarz</string>
+    
+    <!-- Notes Screen -->
+    <string name="notes_title">Notatki</string>
+    <string name="no_notes">Brak notatek</string>
+    <string name="delete_selected_notes">Usuń zaznaczone notatki</string>
+    <string name="delete_notes_confirmation">Czy na pewno chcesz usunąć %d notatek?</string>
+    
+    <!-- Note Detail Screen -->
+    <string name="new_note">Nowa Notatka</string>
+    <string name="edit_note">Edytuj Notatkę</string>
+    <string name="title">Tytuł</string>
+    <string name="add_photo">Dodaj Zdjęcie</string>
+    <string name="add_voice">Dodaj Głos</string>
+    <string name="set_reminder">Ustaw Przypomnienie</string>
+    <string name="clear_reminder">Usuń Przypomnienie</string>
+    <string name="reminder_label">Przypomnienie: %s</string>
+    <string name="delete_note">Usuń Notatkę</string>
+    <string name="delete_note_confirmation">Czy na pewno chcesz usunąć tę notatkę?</string>
+    
+    <!-- Tasks Screen -->
+    <string name="tasks_title">Zadania</string>
+    <string name="no_tasks">Brak zadań</string>
+    <string name="delete_selected_tasks">Usuń zaznaczone zadania</string>
+    <string name="delete_tasks_confirmation">Czy na pewno chcesz usunąć %d zadań?</string>
+    <string name="due_label">Termin: %s</string>
+    
+    <!-- Task Detail Screen -->
+    <string name="new_task">Nowe Zadanie</string>
+    <string name="edit_task">Edytuj Zadanie</string>
+    <string name="delete_task">Usuń Zadanie</string>
+    <string name="delete_task_confirmation">Czy na pewno chcesz usunąć to zadanie?</string>
+    
+    <!-- Settings Screen -->
+    <string name="settings_title">Ustawienia</string>
+    <string name="in_the_future">W przyszłości</string>
+    
+    <!-- Permissions -->
+    <string name="permission_required">Wymagane Uprawnienie</string>
+    <string name="notification_permission_message">Aby wysyłać przypomnienia, LockNote potrzebuje uprawnienia do powiadomień.</string>
+    <string name="alarm_permission_message">Aby ustawić dokładne przypomnienia, LockNote potrzebuje uprawnienia do planowania dokładnych alarmów. Proszę przyznać to uprawnienie w Ustawieniach.</string>
+    <string name="open_settings">Otwórz Ustawienia</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Przypomnienia</string>
+    <string name="notification_channel_description">Powiadomienia o przypomnieniach notatek i zadań</string>
+    <string name="notification_title">LockNote</string>
+    <string name="notification_text">Masz przypomnienie. Kliknij aby przeczytać więcej.</string>
+    
+    <!-- Biometric -->
+    <string name="biometric_title">Odblokuj LockNote</string>
+    <string name="biometric_subtitle">Użyj odcisku palca aby uzyskać dostęp do notatek</string>
+    <string name="biometric_description">Uwierzytelnienie biometryczne jest wymagane do korzystania z LockNote.</string>
+    <string name="authentication_failed">Uwierzytelnienie nie powiodło się.</string>
+    <string name="authentication_error">Błąd uwierzytelnienia: %s</string>
+    <string name="biometric_unavailable_warning">Zabezpieczenia biometryczne niedostępne. Aplikacja odblokowana.</string>
+    
+    <!-- PIN Fallback -->
+    <string name="pin_setup_title">Utwórz PIN aplikacji</string>
+    <string name="pin_setup_instruction">Wprowadź 4-cyfrowy PIN</string>
+    <string name="pin_confirm_instruction">Potwierdź swój PIN</string>
+    <string name="pin_mismatch">PIN-y nie pasują do siebie. Spróbuj ponownie.</string>
+    <string name="pin_login_title">Wprowadź PIN</string>
+    <string name="pin_login_instruction">Wprowadź 4-cyfrowy PIN aby odblokować</string>
+    <string name="pin_incorrect">Nieprawidłowy PIN</string>
+    <string name="security_setup_required">Wymagana konfiguracja zabezpieczeń</string>
+    <string name="security_setup_message">Twoje urządzenie nie ma bezpiecznej blokady ekranu. Aby chronić swoje notatki, skonfiguruj blokadę urządzenia lub utwórz PIN dla tej aplikacji.</string>
+    <string name="setup_device_lock">Ustaw blokadę urządzenia</string>
+    <string name="create_app_pin">Utwórz PIN aplikacji</string>
+    
+    <!-- Settings - Security -->
+    <string name="security_title">Bezpieczeństwo</string>
+    <string name="use_app_pin">Użyj PIN-u aplikacji</string>
+    <string name="use_app_pin_summary">Użyj PIN-u zamiast/oprócz blokady urządzenia</string>
+    <string name="change_pin">Zmień PIN</string>
+    <!-- Password Generator -->
+    <string name="generator_title">Generator</string>
+    <string name="password_length">Długość: %d</string>
+    <string name="include_uppercase">A-Z</string>
+    <string name="include_lowercase">a-z</string>
+    <string name="include_numbers">0-9</string>
+    <string name="include_symbols">!@#</string>
+    <string name="generate">Generuj</string>
+    <string name="copy">Kopiuj</string>
+    <string name="password_copied">Hasło skopiowane do schowka</string>
+    <string name="nav_gallery">Galeria</string>
+    <string name="no_images">Brak zdjęć</string>
+    <string name="add_image">Dodaj Zdjęcie</string>
+
+    <!-- Shake to Lock -->
+    <string name="shake_to_lock_title">Potrząśnij by zablokować</string>
+    <string name="shake_to_lock_enable">Włącz potrząsanie</string>
+    <string name="shake_to_lock_summary">Potrząśnij urządzeniem, aby zamknąć aplikację</string>
+    <string name="shake_sensitivity">Czułość potrząśnięcia</string>
+    <string name="sensitivity_high">Wysoka (Łatwo)</string>
+    <string name="sensitivity_low">Niska (Trudno)</string>
+    <!-- Content Descriptions -->
+    <string name="cd_add">Dodaj</string>
+    <string name="cd_previous_month">Poprzedni miesiąc</string>
+    <string name="cd_next_month">Następny miesiąc</string>
+    <string name="cd_camera">Aparat</string>
+    <string name="cd_record_audio">Nagraj dźwięk</string>
+    <string name="cd_attached_image">Załączony obraz</string>
+    <string name="cd_remove_image">Usuń obraz</string>
+    <string name="cd_delete_audio">Usuń dźwięk</string>
+    <string name="cd_fingerprint_icon">Ikona odcisku palca</string>
+
+    <!-- Generator -->
+    <string name="label_generated_password">Wygenerowane hasło</string>
+
+    <!-- Calendar -->
+    <string name="no_events">Brak wydarzeń w tym dniu</string>
+    <string name="untitled_note">Notatka bez tytułu</string>
+    <string name="untitled_task">Zadanie bez tytułu</string>
+
+    <!-- Note Detail -->
+    <string name="label_audio_recording">Nagranie Audio</string>
+
+    <!-- New Strings from Refactor -->
+    <string name="cd_gallery">Galeria</string>
+    <string name="label_gallery">Galeria</string>
+    <string name="label_camera">Aparat</string>
+    <string name="cd_stop_audio">Zatrzymaj Audio</string>
+    <string name="cd_play_audio">Odtwórz Audio</string>
+    <string name="filter_all">Wszystkie</string>
+    <string name="action_note">Notatka</string>
+    <string name="action_task">Zadanie</string>
+    <string name="label_edited">Edytowano: </string>
+    <string name="create_new_title">Utwórz nowe</string>
+    <string name="delete_selected_title">Usuń zaznaczone?</string>
+    <string name="delete_selected_message">Czy na pewno chcesz usunąć %d elementów?</string>
+    <string name="selected_count">Zaznaczono: %d</string>
+    <string name="nav_generator">Gen</string>
+</resources>

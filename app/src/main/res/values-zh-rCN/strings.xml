@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">LockNote</string>
+    <string name="privacy_policy_title">隐私政策</string>
+    <string name="privacy_policy_summary">请阅读并接受我们的隐私政策以继续使用该应用程序。我们尊重您的隐私，不收集个人数据。</string>
+    <string name="privacy_policy_content">
+        LockNote 隐私政策\n\n
+        最后更新：2025年12月02日\n\n
+        1. 简介\n
+        欢迎使用 LockNote。我们尊重您的隐私，并致力于保护您的个人数据。本隐私政策将告知您我们在您访问我们的应用程序时如何处理您的个人数据，并告知您您的隐私权以及法律如何保护您。\n\n
+        2. 数据收集\n
+        LockNote 旨在成为一款私密、安全的笔记应用程序。我们不会收集、存储或将您的任何个人数据传输到外部服务器。所有数据（包括笔记、任务和生物识别信息）均存储在您的本地设备上。\n\n
+        3. 生物识别数据\n
+        我们使用您设备的生物识别认证功能（指纹、面部解锁）来保护您的笔记。我们无法访问您的原始生物识别数据。认证完全由 Android 系统处理。\n\n
+        4. 权限\n
+        - 相机/音频：仅在您明确选择向笔记添加照片 or 语音备忘录时使用。\n
+        - 存储：用于在本地保存您的笔记和媒体文件。\n
+        - 通知/闹钟：用于向您发送笔记和任务提醒。\n\n
+        5. 联系我们\n
+        如果您对本隐私政策有任何疑问，请通过 szyszlakkonrad@gmail.com 联系我们。
+    </string>
+    <string name="privacy_policy_link_text">阅读完整隐私政策</string>
+    <string name="accept">接受</string>
+    <string name="decline">拒绝</string>
+    
+    <!-- Common -->
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="save">保存</string>
+    <string name="back">返回</string>
+    <string name="confirm">确认</string>
+    <string name="close">关闭</string>
+    
+    <!-- Login Screen -->
+    <string name="unlock_locknote">解锁 LockNote</string>
+    <string name="tap_to_unlock">点击解锁</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_notes">笔记</string>
+    <string name="nav_tasks">任务</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_calendar">日历</string>
+    
+    <!-- Notes Screen -->
+    <string name="notes_title">笔记</string>
+    <string name="no_notes">还没有笔记</string>
+    <string name="delete_selected_notes">删除选中的笔记</string>
+    <string name="delete_notes_confirmation">确定要删除 %d 条笔记吗？</string>
+    
+    <!-- Note Detail Screen -->
+    <string name="new_note">新笔记</string>
+    <string name="edit_note">编辑笔记</string>
+    <string name="title">标题</string>
+    <string name="add_photo">添加照片</string>
+    <string name="add_voice">添加语音</string>
+    <string name="set_reminder">设置提醒</string>
+    <string name="clear_reminder">清除提醒</string>
+    <string name="reminder_label">提醒：%s</string>
+    <string name="delete_note">删除笔记</string>
+    <string name="delete_note_confirmation">确定要删除这条笔记吗？</string>
+    
+    <!-- Tasks Screen -->
+    <string name="tasks_title">任务</string>
+    <string name="no_tasks">还没有任务</string>
+    <string name="delete_selected_tasks">删除选中的任务</string>
+    <string name="delete_tasks_confirmation">确定要删除 %d 个任务吗？</string>
+    <string name="due_label">截止日期：%s</string>
+    
+    <!-- Task Detail Screen -->
+    <string name="new_task">新任务</string>
+    <string name="edit_task">编辑任务</string>
+    <string name="delete_task">删除任务</string>
+    <string name="delete_task_confirmation">确定要删除这个任务吗？</string>
+    
+    <!-- Settings Screen -->
+    <string name="settings_title">设置</string>
+    <string name="in_the_future">未来功能</string>
+    
+    <!-- Permissions -->
+    <string name="permission_required">需要权限</string>
+    <string name="notification_permission_message">要发送提醒，LockNote 需要通知权限。</string>
+    <string name="alarm_permission_message">要设置精确提醒，LockNote 需要安排精确闹钟的权限。请在设置中授予此权限。</string>
+    <string name="open_settings">打开设置</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">提醒</string>
+    <string name="notification_channel_description">笔记和任务提醒通知</string>
+    <string name="notification_title">LockNote</string>
+    <string name="notification_text">您有一个提醒。点击查看详情。</string>
+    
+    <!-- Biometric -->
+    <string name="biometric_title">解锁 LockNote</string>
+    <string name="biometric_subtitle">使用指纹访问您的笔记</string>
+    <string name="biometric_description">使用 LockNote 需要生物识别认证。</string>
+    <string name="authentication_failed">认证失败。</string>
+    <string name="authentication_error">认证错误：%s</string>
+    <string name="biometric_unavailable_warning">生物识别安全不可用。应用已解锁。</string>
+    
+    <!-- PIN Fallback -->
+    <string name="pin_setup_title">创建应用 PIN 码</string>
+    <string name="pin_setup_instruction">输入 4 位 PIN 码</string>
+    <string name="pin_confirm_instruction">确认您的 PIN 码</string>
+    <string name="pin_mismatch">PIN 码不匹配。请重试。</string>
+    <string name="pin_login_title">输入 PIN 码</string>
+    <string name="pin_login_instruction">输入您的 4 位 PIN 码以解锁</string>
+    <string name="pin_incorrect">PIN 码不正确</string>
+    <string name="security_setup_required">需要安全设置</string>
+    <string name="security_setup_message">您的设备没有安全的锁屏。为了保护您的笔记，请设置设备锁或为此应用创建 PIN 码。</string>
+    <string name="setup_device_lock">设置设备锁</string>
+    <string name="create_app_pin">创建应用 PIN 码</string>
+    
+    <!-- Settings - Security -->
+    <string name="security_title">安全</string>
+    <string name="use_app_pin">使用应用 PIN 码</string>
+    <string name="use_app_pin_summary">使用 PIN 码代替/作为设备锁的补充</string>
+    <string name="change_pin">更改 PIN 码</string>
+    <!-- Password Generator -->
+    <string name="generator_title">生成器</string>
+    <string name="password_length">长度: %d</string>
+    <string name="include_uppercase">A-Z</string>
+    <string name="include_lowercase">a-z</string>
+    <string name="include_numbers">0-9</string>
+    <string name="include_symbols">!@#</string>
+    <string name="generate">生成</string>
+    <string name="copy">复制</string>
+    <string name="password_copied">密码已复制到剪贴板</string>
+    <string name="nav_gallery">画廊</string>
+    <string name="no_images">暂无图片</string>
+    <string name="add_image">添加图片</string>
+
+    <!-- Shake to Lock -->
+    <string name="shake_to_lock_title">摇动锁定</string>
+    <string name="shake_to_lock_enable">启用摇动锁定</string>
+    <string name="shake_to_lock_summary">摇动设备立即关闭应用</string>
+    <string name="shake_sensitivity">摇动灵敏度</string>
+    <string name="sensitivity_high">高 (容易)</string>
+    <string name="sensitivity_low">低 (困难)</string>
+    <!-- Content Descriptions -->
+    <string name="cd_add">添加</string>
+    <string name="cd_previous_month">上个月</string>
+    <string name="cd_next_month">下个月</string>
+    <string name="cd_camera">相机</string>
+    <string name="cd_record_audio">录音</string>
+    <string name="cd_attached_image">附件图片</string>
+    <string name="cd_remove_image">移除图片</string>
+    <string name="cd_delete_audio">删除音频</string>
+    <string name="cd_fingerprint_icon">指纹图标</string>
+
+    <!-- Generator -->
+    <string name="label_generated_password">生成的密码</string>
+
+    <!-- Calendar -->
+    <string name="no_events">今天没有事件</string>
+    <string name="untitled_note">无标题笔记</string>
+    <string name="untitled_task">无标题任务</string>
+
+    <!-- Note Detail -->
+    <string name="label_audio_recording">录音</string>
+
+    <!-- New Strings from Refactor -->
+    <string name="cd_gallery">画廊</string>
+    <string name="label_gallery">画廊</string>
+    <string name="label_camera">相机</string>
+    <string name="cd_stop_audio">停止音频</string>
+    <string name="cd_play_audio">播放音频</string>
+    <string name="filter_all">全部</string>
+    <string name="action_note">笔记</string>
+    <string name="action_task">任务</string>
+    <string name="label_edited">编辑于：</string>
+    <string name="create_new_title">新建</string>
+    <string name="delete_selected_title">删除选中项？</string>
+    <string name="delete_selected_message">确定要删除 %d 个项目吗？</string>
+    <string name="selected_count">已选择 %d 项</string>
+    <string name="nav_generator">生成</string>
+</resources>

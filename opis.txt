@@ -1,0 +1,59 @@
+LockNote: The Definitive Secure Vault for Your Digital Life
+
+In an era of constant surveillance and data breaches, privacy is no longer a given—it is a responsibility. LockNote is engineered for those who demand absolute control over their information. It is not merely a notepad; it is an offline, encrypted sanctuary for your most sensitive data, thoughts, and plans.
+
+UNCOMPROMISING SECURITY ARCHITECTURE
+
+We operate on a zero-trust, local-first philosophy. Your data never leaves your device. There are no cloud backups to hack, no servers to subpoena, and no accounts to track.
+
+Military-Grade Encryption
+Every note, image, and recording is secured using AES-256-GCM encryption. This is the same standard used by security agencies globally to protect classified information. Your keys are hardware-backed within the Android Keystore, making them virtually impossible to extract.
+
+Biometric Authentication
+Access your vault instantly and securely using your unique fingerprint. This ensures that you—and only you—can access your stored information.
+
+Shake-to-Lock Protocol
+In critical moments, discretion is paramount. A vigorous shake of your device instantly terminates the session and locks the application, ensuring your data remains unseen.
+
+BEYOND SIMPLE TEXT: A MULTIMEDIA SECURE ENCLAVE
+
+LockNote is designed for comprehensive data capture. It serves as a secure repository for various forms of sensitive information.
+
+Encrypted Voice Records
+Capture verbal memos, meetings, or sensitive interviews. Audio data is encrypted immediately upon recording, ensuring that your conversations remain private.
+
+Secure Visual Documentation
+Photograph documents, receipts, or whiteboards directly into the encrypted container. These images never appear in your public gallery, ensuring total isolation from other apps and cloud sync services.
+
+Structured Task Management
+Organize complex projects and deadlines within the same secure environment. Set discreet reminders that notify you without revealing sensitive content on your lock screen.
+
+Integrated Password Generator
+Eliminate weak credentials. Generate cryptographically strong, random passwords on-demand. Customize complexity rules (length, symbols, alphanumeric) to forge unbreakable keys for your digital accounts, directly within your secure perimeter.
+
+PROFESSIONAL DESIGN & USABILITY
+
+Security does not require sacrificing usability. LockNote features a sophisticated, distraction-free interface built on Material Design 3 principles. It adapts to your device's theme while maintaining a professional aesthetic suitable for any business environment.
+
+THE LOCKNOTE GUARANTEE
+
+100% Offline
+Complete functionality without an internet connection. Your data is physically located on your device.
+
+Zero Tracking
+We collect no analytics, no metadata, and no personal information.
+
+Total Sovereignty
+You are the sole owner of your encryption keys and your data.
+
+Reclaim your privacy. Download LockNote today.
+
+---
+[BRIEF INTRODUCTION (Max 60 chars)]
+LockNote: Secure Vault for Notes, Tasks & Passwords
+
+[SHORT DESCRIPTION (80 chars)]
+Secure offline vault for notes, tasks & passwords. AES-256 encryption & biometric lock.
+
+[RELEASE NOTES / NEW IN THIS VERSION]
+Launch Release: LockNote is your private, offline secure vault. Features include encrypted notes with voice/photo attachments, secure task management, and a built-in strong password generator. Zero tracking, zero cloud, 100% privacy.
